@@ -1,185 +1,392 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ProsthoPlanner - Privacy Policy</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - ProsthoPlanner | Dental Prosthetic Planning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
-<!-- Bootstrap -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
 
-<style>
-body {
-    background: linear-gradient(to right, #f8fbff, #e6f7ff);
-    font-family: 'Segoe UI', sans-serif;
-}
+    body {
+      background: linear-gradient(145deg, #eef2fc 0%, #e8f0fe 45%, #dfeaff 100%);
+      color: #1a2c3e;
+      padding: 40px 20px;
+    }
 
-.header {
-    background: linear-gradient(to right, #00b4db, #0083b0);
-    color: white;
-    padding: 40px;
-    text-align: center;
-    border-radius: 0 0 30px 30px;
-}
+    .policy-container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
 
-.card-custom {
-    background: white;
-    border-radius: 20px;
-    padding: 25px;
-    margin-bottom: 20px;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
-    transition: transform 0.3s ease;
-}
+    /* Hero Section - ProsthoPlanner Premium */
+    .hero-premium {
+      background: linear-gradient(125deg, #0f2b4d 0%, #1a3f66 40%, #2c5282 100%);
+      color: white;
+      border-radius: 36px;
+      padding: 48px 42px;
+      box-shadow: 0 25px 45px rgba(15, 43, 77, 0.3);
+      margin-bottom: 32px;
+      position: relative;
+      overflow: hidden;
+    }
 
-.card-custom:hover {
-    transform: translateY(-5px);
-}
+    .hero-premium::before {
+      content: "";
+      position: absolute;
+      top: -30%;
+      right: -10%;
+      width: 280px;
+      height: 280px;
+      background: radial-gradient(circle, rgba(76, 201, 240, 0.2) 0%, rgba(67, 97, 238, 0) 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
 
-h2 {
-    color: #0083b0;
-    margin-bottom: 15px;
-}
+    .hero-premium::after {
+      content: "";
+      position: absolute;
+      bottom: -20%;
+      left: -5%;
+      width: 240px;
+      height: 240px;
+      background: radial-gradient(circle, rgba(72, 149, 239, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
 
-.footer {
-    text-align: center;
-    padding: 20px;
-    color: #777;
-}
+    .badge-premium {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(4px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 6px 18px;
+      border-radius: 60px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-bottom: 24px;
+    }
 
-.btn-top {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    background: #00b4db;
-    color: white;
-    border-radius: 50%;
-    padding: 12px 15px;
-    cursor: pointer;
-}
-</style>
+    .hero-premium h1 {
+      font-size: 42px;
+      line-height: 1.2;
+      margin-bottom: 16px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #FFFFFF, #c8e2ff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
 
+    .hero-premium p {
+      font-size: 16px;
+      line-height: 1.7;
+      max-width: 780px;
+      color: rgba(255, 255, 255, 0.92);
+      font-weight: 400;
+    }
+
+    /* Main Content Card */
+    .privacy-card {
+      background: #ffffff;
+      border-radius: 32px;
+      padding: 40px 42px;
+      box-shadow: 0 20px 45px rgba(0, 20, 50, 0.08);
+      border: 1px solid #e2edff;
+    }
+
+    .effective-badge {
+      background: #eef4ff;
+      border-left: 4px solid #2c7da0;
+      padding: 14px 22px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #1f4e6e;
+      margin-bottom: 28px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .intro-text {
+      font-size: 15px;
+      line-height: 1.9;
+      color: #2c3f5c;
+      margin-bottom: 32px;
+      background: #fafcff;
+      padding: 16px 20px;
+      border-radius: 24px;
+      border: 1px solid #e9f0fe;
+    }
+
+    /* Section Styling */
+    .policy-section {
+      margin-bottom: 28px;
+      background: #ffffff;
+      border: 1px solid #eef3fc;
+      border-radius: 24px;
+      padding: 24px 28px;
+      transition: all 0.2s ease;
+    }
+
+    .policy-section:hover {
+      border-color: #cddff5;
+      box-shadow: 0 6px 14px rgba(44, 82, 130, 0.05);
+    }
+
+    .policy-section h2 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #1f4870;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .policy-section h2 i {
+      color: #2c7da0;
+      font-size: 24px;
+    }
+
+    .policy-section p {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #2f405c;
+      margin-bottom: 12px;
+    }
+
+    .policy-section ul {
+      margin-top: 12px;
+      padding-left: 26px;
+    }
+
+    .policy-section li {
+      margin-bottom: 10px;
+      color: #3a4d6e;
+      line-height: 1.7;
+      font-size: 14.5px;
+    }
+
+    .highlight-box {
+      background: linear-gradient(115deg, #f0f6ff, #f9fcff);
+      border-radius: 20px;
+      padding: 20px 24px;
+      margin-top: 16px;
+      border: 1px solid #e0edfe;
+    }
+
+    .contact-card {
+      background: linear-gradient(135deg, #f0f5fe, #e8f0fd);
+      border-radius: 24px;
+      padding: 24px 28px;
+      border: 1px solid #d4e2fc;
+    }
+
+    .contact-card strong {
+      color: #1f4870;
+      font-size: 16px;
+    }
+
+    .footer-note {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 13px;
+      color: #6a7f9f;
+      border-top: 1px solid #e2edff;
+      padding-top: 24px;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 20px 16px;
+      }
+      .hero-premium {
+        padding: 32px 24px;
+      }
+      .hero-premium h1 {
+        font-size: 30px;
+      }
+      .privacy-card {
+        padding: 24px 20px;
+      }
+      .policy-section {
+        padding: 18px 16px;
+      }
+      .policy-section h2 {
+        font-size: 19px;
+      }
+    }
+  </style>
 </head>
-
 <body>
-
-<!-- HEADER -->
-<div class="header">
-    <h1>ProsthoPlanner</h1>
-    <p>Privacy Policy</p>
-</div>
-
-<div class="container mt-4">
-
-    <!-- INTRO -->
-    <div class="card-custom">
-        <h2>1. Introduction</h2>
-        <p>
-        ProsthoPlanner is committed to protecting patient and user data. 
-        This Privacy Policy explains how we collect, use, and secure your information.
-        </p>
+  <div class="policy-container">
+    <!-- Premium Hero Section -->
+    <div class="hero-premium">
+      <div class="badge-premium">
+        <i class="bi bi-shield-check"></i> ProsthoPlanner · Data Protection
+      </div>
+      <h1>Privacy & Security <br>for Dental Professionals</h1>
+      <p>
+        ProsthoPlanner is a comprehensive dental prosthetic planning platform that respects patient confidentiality and clinician data rights. This Privacy Policy explains how we collect, use, and safeguard your information while delivering advanced prosthetic case management, digital workflows, and treatment planning tools.
+      </p>
     </div>
 
-    <!-- DATA COLLECTION -->
-    <div class="card-custom">
-        <h2>2. Information We Collect</h2>
+    <!-- Main Privacy Content -->
+    <div class="privacy-card">
+      <div class="effective-badge">
+        <i class="bi bi-calendar3" style="font-size: 1.2rem;"></i>
+        <span>Effective Date: April 1, 2026 | Last Updated: March 31, 2026</span>
+      </div>
+
+      <div class="intro-text">
+        <i class="bi bi-info-circle-fill me-2" style="color: #2c7da0;"></i>
+        ProsthoPlanner (“we,” “our,” or “us”) is committed to protecting the privacy of dental professionals, clinics, and patients whose data may be processed within our platform. By using ProsthoPlanner for case planning, prosthetic design collaboration, and clinical documentation, you trust us with sensitive health-related information — we treat that responsibility with the highest ethical and legal standards.
+      </div>
+
+      <!-- Section 1 -->
+      <div class="policy-section">
+        <h2><i class="bi bi-database"></i> 1. Information We Collect</h2>
+        <p>ProsthoPlanner collects essential data to enable accurate prosthetic planning, case management, and secure collaboration. We collect the following categories:</p>
         <ul>
-            <li>Patient personal details (name, age, gender)</li>
-            <li>Medical history and clinical data</li>
-            <li>Blood investigation values</li>
-            <li>Imaging data (OPG, CBCT)</li>
-            <li>Login credentials</li>
+          <li><strong>Account & Profile Data:</strong> Full name, professional credentials (DDS, DMD, BDS, dental technician), practice/clinic name, email address, hashed password, phone number.</li>
+          <li><strong>Prosthetic Case Records:</strong> Patient identifiers (name, age, medical history notes), dental impressions (digital scans), prosthetic designs, treatment stages, crown/bridge/implant planning data, material specifications.</li>
+          <li><strong>Clinical Documentation:</strong> Radiographic references, photographs, occlusal analysis, shade selection, laboratory communication notes.</li>
+          <li><strong>Activity & Usage:</strong> Login timestamps, case creation history, collaboration logs, and feature interactions to improve workflow.</li>
+          <li><strong>Notification Preferences:</strong> Reminder settings for follow-ups, lab updates, and case milestones.</li>
         </ul>
-    </div>
+        <div class="highlight-box">
+          <i class="bi bi-shield-lock-fill me-2"></i> <strong>Patient Data Protection:</strong> All patient-related information is treated as Protected Health Information (PHI) and is never sold or shared for marketing purposes.
+        </div>
+      </div>
 
-    <!-- DATA USAGE -->
-    <div class="card-custom">
-        <h2>3. How We Use Data</h2>
-        <p>
-        The collected data is used to:
-        </p>
+      <!-- Section 2 -->
+      <div class="policy-section">
+        <h2><i class="bi bi-cpu"></i> 2. How We Use Your Information</h2>
         <ul>
-            <li>Provide clinical analysis</li>
-            <li>Generate treatment suggestions</li>
-            <li>Improve decision-making support</li>
-            <li>Enhance application performance</li>
+          <li>Create and manage your ProsthoPlanner professional account.</li>
+          <li>Enable digital prosthetic case creation, editing, and version tracking.</li>
+          <li>Facilitate secure collaboration between clinicians, technicians, and lab partners.</li>
+          <li>Provide AI-assisted prosthetic design recommendations and margin analysis (when applicable).</li>
+          <li>Send reminders for pending cases, lab delivery dates, and patient follow-ups.</li>
+          <li>Improve platform performance, workflow analytics, and user experience.</li>
+          <li>Comply with legal obligations and enforce our Terms of Service.</li>
         </ul>
-    </div>
+      </div>
 
-    <!-- DATA SECURITY -->
-    <div class="card-custom">
-        <h2>4. Data Security</h2>
+      <!-- Section 3: Prosthetic Planning & AI Features -->
+      <div class="policy-section">
+        <h2><i class="bi bi-stack"></i> 3. Prosthetic Planning & AI Assistance</h2>
         <p>
-        We follow secure practices to protect user data:
+          ProsthoPlanner may offer intelligent assistance features such as crown contour suggestions, abutment selection guidance, or restorative margin detection. Any AI-generated suggestions are based on de-identified design patterns and do not include personal patient identifiers unless explicitly provided by the clinician. Users retain full control over final treatment decisions.
         </p>
+      </div>
+
+      <!-- Section 4: Data Security & Encryption -->
+      <div class="policy-section">
+        <h2><i class="bi bi-lock"></i> 4. Data Security & Encryption</h2>
+        <p>We implement enterprise-grade security measures to protect your prosthetic cases and account information:</p>
         <ul>
-            <li>Encrypted communication</li>
-            <li>Secure API handling</li>
-            <li>Restricted access to sensitive data</li>
+          <li>End-to-end encryption for all data transmitted between your device and our servers (TLS 1.3).</li>
+          <li>AES-256 encryption for stored case files, images, and digital impressions.</li>
+          <li>Multi-factor authentication (MFA) support for enhanced account protection.</li>
+          <li>Regular security audits and penetration testing.</li>
+          <li>Role-based access controls for clinic teams and lab partners.</li>
         </ul>
-    </div>
+      </div>
 
-    <!-- USER RIGHTS -->
-    <div class="card-custom">
-        <h2>5. User Rights</h2>
-        <p>
-        Users have the right to:
-        </p>
+      <!-- Section 5: Sharing & Disclosure -->
+      <div class="policy-section">
+        <h2><i class="bi bi-share"></i> 5. When We Share Information</h2>
+        <p>We do not sell or rent personal data. Information may be shared only in these limited scenarios:</p>
         <ul>
-            <li>Access their data</li>
-            <li>Update profile information</li>
-            <li>Delete their account</li>
+          <li><strong>With your consent:</strong> Sharing prosthetic cases with collaborating dental laboratories or specialists you invite.</li>
+          <li><strong>Service providers:</strong> Trusted cloud infrastructure, secure storage, and analytics partners bound by strict confidentiality agreements.</li>
+          <li><strong>Legal compliance:</strong> If required by law, regulation, or valid legal process (e.g., court order, subpoena).</li>
+          <li><strong>Business transfers:</strong> In the event of merger or acquisition, with continued protection under this policy.</li>
         </ul>
-    </div>
+      </div>
 
-    <!-- THIRD PARTY -->
-    <div class="card-custom">
-        <h2>6. Third-Party Services</h2>
+      <!-- Section 6: Your Rights & Control -->
+      <div class="policy-section">
+        <h2><i class="bi bi-person-check"></i> 6. Your Privacy Rights</h2>
+        <p>As a ProsthoPlanner user, you have the following rights regarding your data:</p>
+        <ul>
+          <li><strong>Access:</strong> Request a copy of your personal data and case records.</li>
+          <li><strong>Correction:</strong> Update or correct inaccurate profile or case information.</li>
+          <li><strong>Export:</strong> Export prosthetic case data in standard formats (STL, PDF, etc.).</li>
+          <li><strong>Deletion:</strong> Request account deletion and removal of associated case data (subject to applicable retention requirements).</li>
+          <li><strong>Withdraw consent:</strong> Opt out of non-essential communications or AI assistance features.</li>
+        </ul>
+        <div class="highlight-box">
+          <i class="bi bi-clock-history"></i> <strong>Data Retention:</strong> We retain prosthetic case records as long as your account is active or as necessary to comply with professional documentation standards (typically 7–10 years for dental records). After account deletion, anonymized analytics may be retained.
+        </div>
+      </div>
+
+      <!-- Section 7: International Data Transfers -->
+      <div class="policy-section">
+        <h2><i class="bi bi-globe2"></i> 7. International Data Processing</h2>
         <p>
-        ProsthoPlanner does not share user data with unauthorized third parties. 
-        Any integrations will follow strict data protection guidelines.
+          ProsthoPlanner operates globally. If you access our platform from outside your home jurisdiction, your information may be transferred to and processed in countries where our data centers are located. We ensure appropriate safeguards (Standard Contractual Clauses) are in place to protect your data in accordance with applicable privacy laws.
         </p>
-    </div>
+      </div>
 
-    <!-- COOKIES -->
-    <div class="card-custom">
-        <h2>7. Cookies & Tracking</h2>
+      <!-- Section 8: Cookies & Tracking -->
+      <div class="policy-section">
+        <h2><i class="bi bi-browser-chrome"></i> 8. Cookies & Local Storage</h2>
         <p>
-        We may use minimal tracking technologies to improve user experience.
+          ProsthoPlanner uses essential cookies and local storage to remember your session preferences, maintain secure login, and improve loading performance. No third-party advertising or cross-site tracking cookies are deployed. You may disable cookies in your browser settings, but some platform features may be affected.
         </p>
-    </div>
+      </div>
 
-    <!-- CHANGES -->
-    <div class="card-custom">
-        <h2>8. Policy Updates</h2>
+      <!-- Section 9: Children’s Privacy -->
+      <div class="policy-section">
+        <h2><i class="bi bi-heart"></i> 9. Children’s Privacy</h2>
         <p>
-        This policy may be updated periodically. Users will be notified of major changes.
+          ProsthoPlanner is intended for licensed dental professionals, dental students, and certified laboratory technicians. We do not knowingly collect personal information from individuals under 18 years of age. If we become aware of such data, we will delete it immediately.
         </p>
-    </div>
+      </div>
 
-    <!-- CONTACT -->
-    <div class="card-custom">
-        <h2>9. Contact Us</h2>
+      <!-- Section 10: Updates to This Policy -->
+      <div class="policy-section">
+        <h2><i class="bi bi-pencil-square"></i> 10. Changes to This Privacy Policy</h2>
         <p>
-        For any queries, contact: <br>
-        <b>support@prosthoplanner.com</b>
+          We may update this Privacy Policy to reflect new features, regulatory requirements, or security enhancements. Material changes will be communicated via email or in-app notification at least 14 days before implementation. The “Effective Date” at the top of this page indicates when the latest version became active.
         </p>
+      </div>
+
+      <!-- Section 11: Contact & Support -->
+      <div class="policy-section">
+        <h2><i class="bi bi-envelope-paper"></i> 11. Contact ProsthoPlanner Privacy Team</h2>
+        <div class="contact-card">
+          <p><strong><i class="bi bi-building"></i> ProsthoPlanner — Data Protection Office</strong></p>
+          <p><i class="bi bi-envelope-fill me-1"></i> <strong>Email:</strong> prosthoplanner.help@dentalapps.com</p>
+          <p><i class="bi bi-telephone-fill me-1"></i> <strong>Support Hotline:</strong> +1 (888) 477-8686 (Mon–Fri, 9am–6pm EST)</p>
+          <p><i class="bi bi-file-lock2"></i> <strong>Data Deletion Requests:</strong> To request full account and case data removal, submit a verified request via our <strong>Account Deletion Portal</strong> or email us with the subject “GDPR/CCPA Deletion”.</p>
+          <p class="mt-2 mb-0 small text-secondary">For urgent privacy concerns or suspected data incidents, please contact our DPO directly at dpo@prosthoplanner.com</p>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="footer-note">
+        <i class="bi bi-shield-check"></i> ProsthoPlanner complies with HIPAA (where applicable), GDPR, and CCPA standards for health data management.<br>
+        © 2026 ProsthoPlanner — Advanced Digital Prosthetic Workflow. All rights reserved.
+      </div>
     </div>
-
-</div>
-
-<!-- FOOTER -->
-<div class="footer">
-    © 2026 ProsthoPlanner | All Rights Reserved
-</div>
-
-<!-- BACK TO TOP -->
-<div class="btn-top" onclick="scrollTopPage()">↑</div>
-
-<script>
-function scrollTopPage() {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-}
-</script>
-
+  </div>
 </body>
 </html>
